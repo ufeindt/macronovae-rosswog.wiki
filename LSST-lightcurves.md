@@ -7,23 +7,11 @@
 
 ![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_ns12ns12_kappa10.png?raw=true)
 
-### ns12ns12_kappa100 ###
-[[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_ns12ns12_kappa100.dat)]
-[[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_ns12ns12_kappa100.dat)]
-
-![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_ns12ns12_kappa100.png?raw=true)
-
 ### ns12ns14_kappa10 ###
 [[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_ns12ns14_kappa10.dat)]
 [[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_ns12ns14_kappa10.dat)]
 
 ![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_ns12ns14_kappa10.png?raw=true)
-
-### ns12ns14_kappa100 ###
-[[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_ns12ns14_kappa100.dat)]
-[[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_ns12ns14_kappa100.dat)]
-
-![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_ns12ns14_kappa100.png?raw=true)
 
 ### ns13ns13_kappa10 ###
 [[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_ns13ns13_kappa10.dat)]
@@ -31,41 +19,17 @@
 
 ![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_ns13ns13_kappa10.png?raw=true)
 
-### ns13ns13_kappa100 ###
-[[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_ns13ns13_kappa100.dat)]
-[[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_ns13ns13_kappa100.dat)]
-
-![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_ns13ns13_kappa100.png?raw=true)
-
 ### ns14ns14_kappa10 ###
 [[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_ns14ns14_kappa10.dat)]
 [[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_ns14ns14_kappa10.dat)]
 
 ![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_ns14ns14_kappa10.png?raw=true)
 
-### ns14ns14_kappa100 ###
-[[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_ns14ns14_kappa100.dat)]
-[[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_ns14ns14_kappa100.dat)]
-
-![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_ns14ns14_kappa100.png?raw=true)
-
 ### ns14ns18_kappa10 ###
 [[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_ns14ns18_kappa10.dat)]
 [[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_ns14ns18_kappa10.dat)]
 
 ![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_ns14ns18_kappa10.png?raw=true)
-
-### ns14ns18_kappa100 ###
-[[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_ns14ns18_kappa100.dat)]
-[[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_ns14ns18_kappa100.dat)]
-
-![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_ns14ns18_kappa100.png?raw=true)
-
-### ns14ns18_kappa100_max ###
-[[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_ns14ns18_kappa100_max.dat)]
-[[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_ns14ns18_kappa100_max.dat)]
-
-![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_ns14ns18_kappa100_max.png?raw=true)
 
 ### ns14ns18_kappa10_max ###
 [[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_ns14ns18_kappa10_max.dat)]
@@ -189,12 +153,6 @@
 
 ![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_DZ31_NSBH3.png?raw=true)
 
-### DZ31_NSBH3_kappa100 ###
-[[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_DZ31_NSBH3_kappa100.dat)]
-[[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_DZ31_NSBH3_kappa100.dat)]
-
-![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_DZ31_NSBH3_kappa100.png?raw=true)
-
 # Winds #
 
 ### wind1 ###
@@ -257,23 +215,11 @@
 
 ![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_wind10.png?raw=true)
 
-### wind11 ###
-[[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_wind11.dat)]
-[[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_wind11.dat)]
-
-![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_wind11.png?raw=true)
-
 ### wind11_kappa10 ###
 [[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_wind11_kappa10.dat)]
 [[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_wind11_kappa10.dat)]
 
 ![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_wind11_kappa10.png?raw=true)
-
-### wind12 ###
-[[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_wind12.dat)]
-[[Lightcurve data](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/lightcurves/lc_wind12.dat)]
-
-![Lightcurve bla](https://github.com/ufeindt/macronovae-rosswog/blob/master/lightcurves/plots/lc_wind12.png?raw=true)
 
 ### wind12_kappa10 ###
 [[SED](https://raw.githubusercontent.com/ufeindt/macronovae-rosswog/master/data/SED_wind12_kappa10.dat)]
